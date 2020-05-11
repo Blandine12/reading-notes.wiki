@@ -14,7 +14,7 @@ UDP are not secured as TCP. Transferring data it doesn’t establish a strong se
 
 ## 4. Can a socket server application have multiple socket connections? Can a socket connection application be connected to multiple socket servers? Can an application be both a socket server and a socket connection?
 
-On the TCP level the tuple (source ip, source port, destination ip, destination port) must be unique for each simultaneous connection. That means a single client cannot open more than 65535 simultaneous connections to a server. But a server can (theoretically) server 65535 simultaneous connections per client.
+On the TCP level the tuple must be unique for each simultaneous connection. A single client cannot open more than 65535 simultaneous connections to a server.
 
 resource:
 https://www.geeksforgeeks.org/tcp-server-client-implementation-in-c/

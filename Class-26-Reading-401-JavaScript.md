@@ -7,7 +7,7 @@ Refers to the phases of each component.
 
 ## 2. Why are functional components preferred over class components?
 
-Functional components helps to modularize the code better and reduce the amount of code needed to biuld it.
+Functional components helps to modularize the code and reduce the amount of code you need.
 
 ## 3. What is wrong with the following code?
 
